@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReelStream · all movies with posters & working trailers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <div class="header">
+        <div class="logo"><h1>reel · stream</h1></div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+        </div>
+    </div>
+
+    <div class="filter-row">
+        <span class="filter-label">FILTER</span>
+        <span class="genre-chip active" data-genre="all">All</span>
+        <span class="genre-chip" data-genre="Hollywood">Hollywood</span>
+        <span class="genre-chip" data-genre="Bollywood">Bollywood</span>
+        <span class="genre-chip" data-genre="South">South Indian</span>
+        <span class="genre-chip" data-genre="Anime">Anime</span>
+    </div>
+
+    <div id="movieGrid" class="movie-grid"></div>
+</div>
+
+<div id="trailerLightbox" class="lightbox">
+    <div class="lightbox-content">
+        <iframe id="ytPlayer"src="" allowfullscreen></iframe>
+    </div>
+    <button class="close-lightbox" id="closeLightbox">&times;</button>
+</div>
+</body>
+<script src="script.js"></script>
+</html>
